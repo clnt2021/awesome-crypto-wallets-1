@@ -66,13 +66,14 @@ Nothing here is financial advice. Always download wallets from the official site
 - [Keplr](https://www.keplr.app/) - Wallet for Cosmos ecosystem chains.
 - [Leather](https://leather.io/) - Bitcoin and Stacks wallet for the browser and mobile.
 - [Solflare](https://solflare.com/) - Solana wallet for the browser and mobile.
+- [WalletConnect](https://walletconnect.com/) - Open protocol, not a wallet: links a mobile or desktop wallet to a dapp through a QR code or deep link, so keys stay in the wallet. Always check the dapp domain shown in the wallet before you approve. [Explained](https://tokenalphabet.com/blog/walletconnect-explained-the-standard-connecting-crypto-wallets-to-web3)
 - [Best Web3 wallets for Ethereum, Solana and Layer 2](https://tokenalphabet.com/blog/best-web3-wallets-for-ethereum-solana-and-layer-2-networks) - Overview by network.
 
 ## Multisig wallets
 
 Wallets that need several approvals (for example 2 of 3 keys) before a transaction goes through, so one lost or stolen key does not drain the funds.
 
-- [Safe](https://safe.global/) - Smart contract multisig for Ethereum and other EVM networks, formerly Gnosis Safe. [Explained](https://tokenalphabet.com/blog/multisig-wallets-explained-protecting-crypto-beyond-seed-phrases)
+- [Safe](https://safe.global/) - Smart contract multisig for Ethereum and other EVM networks, formerly Gnosis Safe. [Explained](https://tokenalphabet.com/blog/safe-wallet-explained-why-daos-trust-multisig-security), see also [multisig wallets explained](https://tokenalphabet.com/blog/multisig-wallets-explained-protecting-crypto-beyond-seed-phrases)
 - [Casa](https://casa.io/) - Bitcoin multisig packaged as a service for individuals, with keys spread across devices.
 - [Nunchuk](https://nunchuk.io/) - Bitcoin multisig wallet with collaborative custody and inheritance features.
 - [Specter](https://specter.solutions/) - Specter Desktop, a Bitcoin multisig coordinator for hardware wallets.
